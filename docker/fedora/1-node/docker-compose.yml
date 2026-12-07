@@ -1,0 +1,7 @@
+services:
+  fdr:
+    build: .
+    image: fdr
+    privileged: true
+    hostname: f1
+    container_name: f1
